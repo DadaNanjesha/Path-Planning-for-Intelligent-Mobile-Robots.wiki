@@ -135,19 +135,4 @@ We welcome contributions to this project! If you'd like to contribute, please fo
 
 ---
 
-## 📧 **Contact**
-
-For questions, feedback, or collaboration opportunities, feel free to reach out:  
-- **Author**: [Dada Nanjesha Gouda Shanbog](https://dada-nanjesha.github.io)
-- **GitHub Profile**: [DadaNanjesha](https://github.com/DadaNanjesha)  
-
----
-
-## 🔗 **Additional Resources**
-- [Project Wiki](https://github.com/DadaNanjesha/Path-Planning-for-Intelligent-Mobile-Robots/wiki)  
-- [Zenodo Archive](https://doi.org/10.5281/zenodo.14954658)  
-- [Author's Website](https://dada-nanjesha.github.io)  
-
----
-
 This Wiki page is designed to be **informative, visually appealing, and easy to navigate**. It provides all the necessary details for users to understand, use, and contribute to your project. Let me know if you need further refinements! 🚀
