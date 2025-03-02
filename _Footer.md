@@ -10,7 +10,7 @@
 
 Have questions, feedback, or collaboration ideas? Feel free to reach out:  
 - **GitHub Profile**: [DadaNanjesha](https://github.com/DadaNanjesha)  
-- **Personal Website**: [Dada Nanjesha's Portfolio](https://dada-nanjesha.github.io)  
+- **Personal Website**: [Dada Nanjesha's Portfolio](https://dadananjeshags.onepage.me/) 
 
 ---
 
